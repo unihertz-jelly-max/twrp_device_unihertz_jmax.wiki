@@ -7,7 +7,7 @@ Memory     | 12 GB RAM (LPDDR5T 9600Mbps)
 Android    | 14
 Storage    | 256 GB (UFS 3.1)
 Display    | 720 x 1520 pixels, 5.05 inches, 60 hz
-Battery    | Litium 4000 mAh, non-removable
+Battery    | Lithium 4000 mAh, non-removable
 Dimensions | 128.7 x 62.7 x 16.3 mm
 Weight     | 180g
 Aux Slot   | Second SIM or SDCard
